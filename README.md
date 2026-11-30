@@ -1,5 +1,7 @@
 # SSD Temperature Monitor
 
+[简体中文](README.zh-CN.md) | [English](README.md)
+
 A lightweight macOS menu bar app that monitors an external SSD's temperature and sends alerts when configured thresholds are reached.
 
 ## Features
