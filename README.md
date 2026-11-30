@@ -2,6 +2,8 @@
 
 [简体中文](README.zh-CN.md) | [English](README.md)
 
+![SSD Temperature Monitor menu bar app screenshot](screenshots/app-menu.png)
+
 A lightweight macOS menu bar app that monitors an external SSD's temperature and sends alerts when configured thresholds are reached.
 
 ## Features

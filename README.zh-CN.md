@@ -4,6 +4,8 @@
 
 [简体中文](README.zh-CN.md) | [English](README.md)
 
+![SSD 温度监测菜单栏应用截图](screenshots/app-menu.png)
+
 ## 功能
 
 - 从菜单栏选择已连接的外接磁盘。
